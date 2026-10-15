@@ -52,7 +52,7 @@ class DragorrodsShinyHuntingGame(Game):
             ("Scarlet/Violet - Mass Outbreak: Get a shiny or gather 2 herba mystica", 4, "Scarlet/Violet", False, False, False),
             ("Scarlet/Violet - Egg: Get a shiny or hatch 100 eggs", 2, "Scarlet/Violet", False, False, False),
             ("Scarlet/Violet - Overworld Encounter: Get a shiny or spend 2 hours looking", 1, "Scarlet/Violet", True, False, False),
-            ("Let's Go - Chain: Get a shiny or spend 1 hour looking with max chain on", 6, "Let's Go", False, False, False),
+            ("Let's Go - Chain: Get a shiny or try for 50 chains", 6, "Let's Go", False, False, False),
             ("Sword/Shield - Chain: Get a shiny or do 100 encounters", 1, "Sword/Shield", False, False, False),
             ("Sword/Shield - Egg: Get a shiny or hatch 100 eggs", 2, "Sword/Shield", False, False, False),
             ("Sword/Shield - Dynamax: Get a shiny or do 4 dynamax adventures", 3, "Sword/Shield", False, False, False),
